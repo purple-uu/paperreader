@@ -11,6 +11,9 @@ spring:
     url: jdbc:mysql://localhost:3306/paperreader?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf8
     username: root
     password: 123456
+  sql:
+    init:
+      mode: always
 
 mybatis:
   type-aliases-package: com.paperreader.entity
